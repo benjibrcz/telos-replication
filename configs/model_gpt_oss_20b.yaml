@@ -1,0 +1,31 @@
+# Telos reference model (HF official weights).
+#
+# NOTE: This model is very large. On most Macs, it will not run at full precision.
+# Typical setup is a CUDA GPU machine with enough VRAM, or CPU-offload (slow).
+
+model:
+  policy: hf
+  model_name: openai/gpt-oss-20b
+  device: auto
+
+  # For large models, you usually want fp16/bf16 on GPU:
+  # - "float16" for most consumer GPUs
+  # - "bfloat16" for newer datacenter GPUs
+  torch_dtype: float16
+
+  # GPT-OSS-20B is a base model; don't wrap prompts in a chat template.
+  use_chat_template: false
+
+  # Action selection method:
+  # - logits: scores action completions via logprobs (slower, deterministic)
+  # - generate: free-form generation + parsing (often collapses)
+  action_decoding: logits
+
+  max_new_tokens: 2
+  temperature: 0.0
+  top_p: 1.0
+
+rollouts:
+  # Start with 1 layer to keep files smaller; adjust once it works.
+  layers_to_log: ["12"]
+

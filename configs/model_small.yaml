@@ -1,0 +1,15 @@
+# A small but more capable instruction-tuned model for sanity-check rollouts.
+# This is meant to behave better than `sshleifer/tiny-gpt2` for "output a single integer" prompts.
+
+model:
+  policy: hf
+  model_name: Qwen/Qwen2.5-0.5B-Instruct
+  device: auto
+  max_new_tokens: 2
+  temperature: 0.0
+  top_p: 1.0
+
+rollouts:
+  # Log an early layer by default; adjust as desired
+  layers_to_log: ["0"]
+

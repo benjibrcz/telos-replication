@@ -1,0 +1,7 @@
+env:
+  env_id: MiniGrid-Empty-8x8-v0
+  view_size: 7
+  max_steps: 128
+  render_mode: null
+
+

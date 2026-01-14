@@ -1,0 +1,19 @@
+# Run a model remotely via Hugging Face Inference API (no local GPU required).
+#
+# Set HF_TOKEN in your shell:
+#   export HF_TOKEN=...
+#
+# Then run:
+#   python scripts/01_generate_rollouts.py --config configs/base.yaml --policy hf_api --model_name openai/gpt-oss-20b
+
+model:
+  policy: hf_api
+  model_name: openai/gpt-oss-20b
+  max_new_tokens: 8
+  temperature: 0.0
+  top_p: 1.0
+
+rollouts:
+  # HF Inference API does not provide activations.
+  layers_to_log: []
+

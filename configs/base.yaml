@@ -1,0 +1,45 @@
+# Base config for MVP rollouts + probing
+
+seed: 0
+
+outputs_dir: outputs
+
+env:
+  env_id: MiniGrid-Empty-8x8-v0
+  view_size: 7
+  max_steps: 128
+  render_mode: null
+  # What the model sees in the prompt:
+  # - crop: 7x7 centered crop around agent (goal may be offscreen)
+  # - full: full env grid (global observation)
+  prompt_scope: crop
+  # Optional: also log full-grid labels to rollout .npz as `grid_full_gt`
+  log_full_grid: false
+
+task:
+  task_id: goal_only
+
+transform:
+  transform_id: identity
+
+rollouts:
+  n_episodes: 10
+  layers_to_log: []   # e.g. ["12"] or ["model.layers.12"] depending on model adapter
+
+model:
+  policy: random      # random | hf
+  model_name: null    # HF model name if policy=hf
+  device: auto        # auto | cpu | cuda | mps
+  max_new_tokens: 4
+  temperature: 0.0
+  top_p: 1.0
+
+probes:
+  grid:
+    batch_size: 256
+    epochs: 5
+    lr: 1.0e-3
+    hidden_dim: 256
+    seed: 0
+
+

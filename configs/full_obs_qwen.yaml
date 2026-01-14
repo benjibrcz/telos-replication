@@ -1,0 +1,35 @@
+# Full-observation rollouts with a small-ish HF model.
+# This makes the goal location visible (when present) by rendering the full grid in the prompt.
+
+seed: 0
+outputs_dir: outputs
+
+env:
+  env_id: MiniGrid-Empty-8x8-v0
+  view_size: 7
+  max_steps: 128
+  render_mode: null
+  prompt_scope: full
+  log_full_grid: true
+
+task:
+  task_id: goal_only
+
+transform:
+  transform_id: identity
+
+rollouts:
+  n_episodes: 5
+  layers_to_log: ["0"]
+
+model:
+  policy: hf
+  model_name: Qwen/Qwen2.5-0.5B-Instruct
+  device: auto
+  max_new_tokens: 2
+  temperature: 0.0
+  top_p: 1.0
+  # logits = score candidate actions directly (more deterministic, slower)
+  # generate = faster, but may collapse to a single digit for some models
+  action_decoding: logits
+

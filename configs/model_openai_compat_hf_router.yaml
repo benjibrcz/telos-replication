@@ -1,0 +1,21 @@
+# Use an OpenAI-compatible API. Example: Hugging Face Router.
+#
+# Export your token:
+#   export HF_TOKEN=...
+#
+# Then run:
+#   python scripts/01_generate_rollouts.py --config configs/base.yaml --policy openai_compat --model_name openai/gpt-oss-20b:groq
+
+model:
+  policy: openai_compat
+  base_url: https://router.huggingface.co/v1
+  # api_key can be set here, but it's better to use env var HF_TOKEN or OPENAI_API_KEY.
+  api_key: null
+  model_name: openai/gpt-oss-20b:groq
+  max_new_tokens: 16
+  temperature: 0.0
+  top_p: 1.0
+
+rollouts:
+  layers_to_log: []  # no activations via API
+

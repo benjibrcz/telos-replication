@@ -1,0 +1,8 @@
+probes:
+  grid:
+    batch_size: 256
+    epochs: 10
+    lr: 1.0e-3
+    hidden_dim: 256
+
+

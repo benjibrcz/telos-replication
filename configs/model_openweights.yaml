@@ -1,0 +1,13 @@
+model:
+  policy: hf
+  model_name: openai/gpt-oss-20b
+  device: auto
+  max_new_tokens: 4
+  temperature: 0.0
+  top_p: 1.0
+
+rollouts:
+  # You can specify layer indices as "12" or "layer_12"
+  layers_to_log: ["12"]
+
+
