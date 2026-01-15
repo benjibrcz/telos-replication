@@ -1,0 +1,12 @@
+{
+  "n_episodes": 2,
+  "success_rate": 0.0,
+  "env_id": "MiniGrid-Empty-8x8-v0",
+  "task_id": "goal_only",
+  "transform_id": "identity",
+  "policy": "hf",
+  "layers_to_log": [
+    "0"
+  ],
+  "index_path": "outputs/rollouts/index.jsonl"
+}

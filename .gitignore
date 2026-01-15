@@ -7,9 +7,6 @@ __pycache__/
 .ruff_cache/
 .ipynb_checkpoints/
 
-# outputs (large)
-outputs/
-
 # local env
 .venv/
 venv/
