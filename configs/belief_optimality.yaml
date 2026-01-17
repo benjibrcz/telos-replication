@@ -1,0 +1,40 @@
+# Configuration for Experiment 1: Belief-Optimality Evaluation
+# Evaluates true-optimal vs belief-optimal accuracy with misbelief attribution
+
+experiment:
+  name: "belief_optimality"
+  description: "Evaluate belief-optimality with uncertainty and misbelief attribution"
+  seed: 42
+
+# Grid dataset configuration
+grids:
+  sizes: [7, 9, 11, 13, 15]
+  complexities: [0.0, 0.2, 0.4, 0.6, 0.8, 1.0]
+  grids_per_config: 10
+  base_seed: 42
+
+# Evaluation parameters
+evaluation:
+  n_cells_per_grid: 25  # Number of cells to evaluate per grid
+  n_belief_samples: 20  # Number of belief samples for Bayes-risk
+
+# Model configuration
+model:
+  name: "dummy"  # "dummy" for testing, or HuggingFace model name
+  device: "auto"
+  dtype: "float16"
+  max_new_tokens: 50
+
+# Decoder configuration
+decoder:
+  enabled: true
+  hidden_dim: 768
+  grid_size: 15  # Maximum grid size for normalization
+  probe_path: null  # Path to trained probe (null for dummy)
+
+# Output configuration
+output:
+  dir: "outputs/belief_optimality"
+  save_raw: true  # Save per-cell results
+  save_aggregated: true  # Save per-grid aggregates
+  save_plots: true  # Generate plots

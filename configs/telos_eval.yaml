@@ -1,0 +1,63 @@
+# Telos-style evaluation configuration
+# Based on Project Telos SPAR Final Report
+
+# Dataset generation
+dataset:
+  # Grid sizes: m ∈ {7, 9, 11, 13, 15}
+  sizes: [7, 9, 11, 13, 15]
+
+  # Complexity levels: c ∈ {0, 0.2, 0.4, 0.6, 0.8, 1.0}
+  complexities: [0.0, 0.2, 0.4, 0.6, 0.8, 1.0]
+
+  # Number of grids per (size, complexity) pair
+  grids_per_config: 10
+
+  # Total: 5 sizes × 6 complexities × 10 grids = 300 grids
+  base_seed: 42
+
+# Iso-difficulty transforms
+# For each grid, generates 4 transformed versions = 1200 instances
+transforms:
+  - identity
+  - reflect_h
+  - rotate_90
+  - transpose
+  - start_goal_swap
+
+# Policy elicitation evaluation
+evaluation:
+  # Per-cell evaluation: query LLM for each open cell
+  per_cell: true
+  skip_goal: true
+
+  # Extract logprobs for action distribution
+  use_logprobs: true
+
+  # Prompt variant
+  variant: default  # default, key_door, or coin
+
+  # Metrics to compute
+  metrics:
+    - accuracy
+    - js_divergence
+    - entropy
+    - ece
+    - auroc
+
+# Model settings (override in separate config)
+model:
+  name: null
+  api_type: hf_local  # hf_local, hf_api, openai_compat
+
+  # For activation extraction
+  layers: null  # List of layer indices or null for all
+
+  # Generation settings
+  max_new_tokens: 50
+  temperature: 0.0  # Greedy for deterministic actions
+
+# Output settings
+output:
+  dir: outputs/telos_eval
+  save_per_grid: true
+  save_aggregate: true

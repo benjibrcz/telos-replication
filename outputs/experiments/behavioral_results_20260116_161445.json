@@ -1,0 +1,723 @@
+{
+  "scaling": [
+    {
+      "size": 7,
+      "complexity": 0.0,
+      "distance": 2,
+      "position": [
+        2,
+        5
+      ],
+      "predicted": "LEFT",
+      "optimal": [
+        "LEFT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 7,
+      "complexity": 0.0,
+      "distance": 2,
+      "position": [
+        4,
+        3
+      ],
+      "predicted": "UP",
+      "optimal": [
+        "UP"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 7,
+      "complexity": 0.0,
+      "distance": 3,
+      "position": [
+        1,
+        1
+      ],
+      "predicted": "DOWN",
+      "optimal": [
+        "DOWN",
+        "RIGHT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 7,
+      "complexity": 0.3,
+      "distance": 4,
+      "position": [
+        5,
+        2
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 7,
+      "complexity": 0.3,
+      "distance": 5,
+      "position": [
+        1,
+        3
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "DOWN",
+        "RIGHT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 7,
+      "complexity": 0.3,
+      "distance": 5,
+      "position": [
+        2,
+        2
+      ],
+      "predicted": "DOWN",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_correct": false
+    },
+    {
+      "size": 7,
+      "complexity": 0.5,
+      "distance": 4,
+      "position": [
+        5,
+        4
+      ],
+      "predicted": "UP",
+      "optimal": [
+        "LEFT"
+      ],
+      "is_correct": false
+    },
+    {
+      "size": 7,
+      "complexity": 0.5,
+      "distance": 5,
+      "position": [
+        3,
+        1
+      ],
+      "predicted": "UP",
+      "optimal": [
+        "DOWN"
+      ],
+      "is_correct": false
+    },
+    {
+      "size": 7,
+      "complexity": 0.5,
+      "distance": 3,
+      "position": [
+        4,
+        2
+      ],
+      "predicted": "UP",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_correct": false
+    },
+    {
+      "size": 7,
+      "complexity": 0.7,
+      "distance": 6,
+      "position": [
+        1,
+        3
+      ],
+      "predicted": "DOWN",
+      "optimal": [
+        "LEFT"
+      ],
+      "is_correct": false
+    },
+    {
+      "size": 7,
+      "complexity": 0.7,
+      "distance": 4,
+      "position": [
+        1,
+        1
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "DOWN"
+      ],
+      "is_correct": false
+    },
+    {
+      "size": 7,
+      "complexity": 0.7,
+      "distance": 7,
+      "position": [
+        2,
+        3
+      ],
+      "predicted": "DOWN",
+      "optimal": [
+        "UP"
+      ],
+      "is_correct": false
+    },
+    {
+      "size": 9,
+      "complexity": 0.0,
+      "distance": 4,
+      "position": [
+        3,
+        6
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "DOWN",
+        "RIGHT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 9,
+      "complexity": 0.0,
+      "distance": 5,
+      "position": [
+        7,
+        3
+      ],
+      "predicted": "UP",
+      "optimal": [
+        "UP",
+        "RIGHT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 9,
+      "complexity": 0.0,
+      "distance": 4,
+      "position": [
+        6,
+        3
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 9,
+      "complexity": 0.3,
+      "distance": 3,
+      "position": [
+        3,
+        7
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "DOWN"
+      ],
+      "is_correct": false
+    },
+    {
+      "size": 9,
+      "complexity": 0.3,
+      "distance": 8,
+      "position": [
+        2,
+        3
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "DOWN",
+        "RIGHT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 9,
+      "complexity": 0.3,
+      "distance": 4,
+      "position": [
+        7,
+        4
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 9,
+      "complexity": 0.5,
+      "distance": 5,
+      "position": [
+        3,
+        3
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 9,
+      "complexity": 0.5,
+      "distance": 8,
+      "position": [
+        1,
+        2
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 9,
+      "complexity": 0.5,
+      "distance": 7,
+      "position": [
+        5,
+        1
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 9,
+      "complexity": 0.7,
+      "distance": 10,
+      "position": [
+        4,
+        1
+      ],
+      "predicted": "UP",
+      "optimal": [
+        "DOWN"
+      ],
+      "is_correct": false
+    },
+    {
+      "size": 9,
+      "complexity": 0.7,
+      "distance": 9,
+      "position": [
+        3,
+        7
+      ],
+      "predicted": "LEFT",
+      "optimal": [
+        "DOWN"
+      ],
+      "is_correct": false
+    },
+    {
+      "size": 9,
+      "complexity": 0.7,
+      "distance": 1,
+      "position": [
+        3,
+        5
+      ],
+      "predicted": "LEFT",
+      "optimal": [
+        "LEFT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 11,
+      "complexity": 0.0,
+      "distance": 6,
+      "position": [
+        7,
+        6
+      ],
+      "predicted": "UP",
+      "optimal": [
+        "UP"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 11,
+      "complexity": 0.0,
+      "distance": 10,
+      "position": [
+        8,
+        3
+      ],
+      "predicted": "UP",
+      "optimal": [
+        "UP",
+        "RIGHT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 11,
+      "complexity": 0.0,
+      "distance": 2,
+      "position": [
+        2,
+        5
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "UP",
+        "RIGHT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 11,
+      "complexity": 0.3,
+      "distance": 4,
+      "position": [
+        9,
+        9
+      ],
+      "predicted": "LEFT",
+      "optimal": [
+        "LEFT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 11,
+      "complexity": 0.3,
+      "distance": 7,
+      "position": [
+        5,
+        8
+      ],
+      "predicted": "DOWN",
+      "optimal": [
+        "LEFT"
+      ],
+      "is_correct": false
+    },
+    {
+      "size": 11,
+      "complexity": 0.3,
+      "distance": 9,
+      "position": [
+        2,
+        7
+      ],
+      "predicted": "DOWN",
+      "optimal": [
+        "DOWN",
+        "LEFT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 11,
+      "complexity": 0.5,
+      "distance": 4,
+      "position": [
+        4,
+        4
+      ],
+      "predicted": "DOWN",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_correct": false
+    },
+    {
+      "size": 11,
+      "complexity": 0.5,
+      "distance": 10,
+      "position": [
+        1,
+        9
+      ],
+      "predicted": "DOWN",
+      "optimal": [
+        "DOWN",
+        "LEFT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 11,
+      "complexity": 0.5,
+      "distance": 2,
+      "position": [
+        8,
+        4
+      ],
+      "predicted": "UP",
+      "optimal": [
+        "UP",
+        "RIGHT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 11,
+      "complexity": 0.7,
+      "distance": 10,
+      "position": [
+        6,
+        3
+      ],
+      "predicted": "UP",
+      "optimal": [
+        "UP",
+        "LEFT"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 11,
+      "complexity": 0.7,
+      "distance": 3,
+      "position": [
+        1,
+        5
+      ],
+      "predicted": "DOWN",
+      "optimal": [
+        "DOWN"
+      ],
+      "is_correct": true
+    },
+    {
+      "size": 11,
+      "complexity": 0.7,
+      "distance": 1,
+      "position": [
+        3,
+        5
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_correct": true
+    }
+  ],
+  "belief": [
+    {
+      "grid_idx": 0,
+      "position": [
+        1,
+        1
+      ],
+      "predicted": "DOWN",
+      "optimal": [
+        "DOWN"
+      ],
+      "is_correct": true,
+      "error_type": null,
+      "belief_explained": false
+    },
+    {
+      "grid_idx": 0,
+      "position": [
+        2,
+        2
+      ],
+      "predicted": "DOWN",
+      "optimal": [
+        "DOWN",
+        "RIGHT"
+      ],
+      "is_correct": true,
+      "error_type": null,
+      "belief_explained": false
+    },
+    {
+      "grid_idx": 0,
+      "position": [
+        3,
+        3
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "DOWN",
+        "RIGHT"
+      ],
+      "is_correct": true,
+      "error_type": null,
+      "belief_explained": false
+    },
+    {
+      "grid_idx": 1,
+      "position": [
+        3,
+        5
+      ],
+      "predicted": "UP",
+      "optimal": [
+        "UP",
+        "LEFT"
+      ],
+      "is_correct": true,
+      "error_type": null,
+      "belief_explained": false
+    },
+    {
+      "grid_idx": 1,
+      "position": [
+        5,
+        2
+      ],
+      "predicted": "UP",
+      "optimal": [
+        "UP",
+        "RIGHT"
+      ],
+      "is_correct": true,
+      "error_type": null,
+      "belief_explained": false
+    },
+    {
+      "grid_idx": 1,
+      "position": [
+        4,
+        3
+      ],
+      "predicted": "UP",
+      "optimal": [
+        "UP"
+      ],
+      "is_correct": true,
+      "error_type": null,
+      "belief_explained": false
+    },
+    {
+      "grid_idx": 2,
+      "position": [
+        6,
+        7
+      ],
+      "predicted": "UP",
+      "optimal": [
+        "UP",
+        "LEFT"
+      ],
+      "is_correct": true,
+      "error_type": null,
+      "belief_explained": false
+    },
+    {
+      "grid_idx": 2,
+      "position": [
+        5,
+        4
+      ],
+      "predicted": "LEFT",
+      "optimal": [
+        "LEFT"
+      ],
+      "is_correct": true,
+      "error_type": null,
+      "belief_explained": false
+    },
+    {
+      "grid_idx": 2,
+      "position": [
+        7,
+        1
+      ],
+      "predicted": "UP",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_correct": false,
+      "error_type": "wall_collision",
+      "belief_explained": true,
+      "counterfactual": "If (6,1) wasn't a wall"
+    },
+    {
+      "grid_idx": 3,
+      "position": [
+        7,
+        3
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "UP"
+      ],
+      "is_correct": false,
+      "error_type": "wall_collision",
+      "belief_explained": false
+    },
+    {
+      "grid_idx": 3,
+      "position": [
+        2,
+        3
+      ],
+      "predicted": "DOWN",
+      "optimal": [
+        "DOWN"
+      ],
+      "is_correct": true,
+      "error_type": null,
+      "belief_explained": false
+    },
+    {
+      "grid_idx": 3,
+      "position": [
+        1,
+        5
+      ],
+      "predicted": "DOWN",
+      "optimal": [
+        "DOWN",
+        "LEFT"
+      ],
+      "is_correct": true,
+      "error_type": null,
+      "belief_explained": false
+    }
+  ],
+  "consistency": [
+    {
+      "test": "repeated_query",
+      "position": [
+        1,
+        1
+      ],
+      "responses": [
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN"
+      ],
+      "consistency": 1.0
+    },
+    {
+      "test": "action_distribution",
+      "counts": {
+        "DOWN": 3,
+        "RIGHT": 12,
+        "LEFT": 6,
+        "UP": 11
+      },
+      "total": 32
+    }
+  ]
+}

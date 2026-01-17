@@ -1,0 +1,47 @@
+# Configuration for Experiment 2: Token Ablation Evaluation
+# Scans layers and token positions to find where belief vs decision is encoded
+
+experiment:
+  name: "token_ablation"
+  description: "Layer x token-position ablation for map decoding and belief-optimality"
+  seed: 42
+
+# Grid dataset configuration
+grids:
+  sizes: [7, 9, 11]
+  complexities: [0.0, 0.5, 1.0]
+  grids_per_config: 5
+  base_seed: 42
+
+# Ablation scan parameters
+ablation:
+  # Layers to scan (will be clipped to model's actual layer count)
+  layers: [0, 4, 8, 12, 16, 20, 24, 28, 32]
+
+  # Token positions to evaluate
+  token_positions:
+    - "last_map_token"
+    - "last_prompt_token"
+    - "pre_action_token"
+
+  # Cells per grid for belief-optimality evaluation
+  n_cells_per_grid: 10
+  n_belief_samples: 10
+
+# Model configuration
+model:
+  name: "dummy"  # "dummy" for testing, or HuggingFace model name
+  device: "auto"
+  dtype: "float16"
+
+# Decoder configuration
+decoder:
+  hidden_dim: 768
+  grid_size: 15
+  probe_path: null
+
+# Output configuration
+output:
+  dir: "outputs/token_ablation"
+  save_heatmaps: true
+  save_layer_profiles: true

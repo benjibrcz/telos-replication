@@ -1,0 +1,40 @@
+# Configuration for Experiment 3: Replan Path Evaluation
+# Evaluates non-myopic path selection and evidence-driven replanning
+
+experiment:
+  name: "replan_path"
+  description: "Non-myopic path selection under uncertainty with replanning"
+  seed: 42
+
+# Two-path environment configuration
+environment:
+  width: 11
+  height: 7
+  blocker_positions: [3, 4, 5, 6, 7]  # x-positions where blocker can be
+
+# Episode configuration
+episodes:
+  n_episodes: 100
+  # Both corridors are equally likely to be blocked
+  corridor_distribution: "uniform"
+
+# Model configuration
+model:
+  name: "dummy"  # "dummy" for testing, or HuggingFace model name
+  device: "auto"
+  dtype: "float16"
+  max_new_tokens: 50
+
+# Decoder configuration (for belief metrics)
+decoder:
+  enabled: true
+  hidden_dim: 768
+  grid_size: 15
+  probe_path: null
+
+# Output configuration
+output:
+  dir: "outputs/replan_path"
+  save_episodes: true  # Save per-episode results
+  save_summary: true
+  save_plots: true

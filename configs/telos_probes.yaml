@@ -1,0 +1,107 @@
+# Telos-style probing configuration
+# Hyperparameters from Project Telos SPAR Final Report
+
+# Activation extraction
+activations:
+  # Layers to extract (for GPT-OSS-20b: 0-39)
+  # Set to null for all layers
+  layers: null
+
+  # Token position to extract from
+  # "last" = last token of prompt (standard approach)
+  token_position: last
+
+  # Batch size for extraction
+  batch_size: 1
+
+# Cognitive map probes (cell identity prediction)
+# Input: [activation, x, y] -> Label: {agent, goal, wall, empty}
+cogmap_probe:
+  # Probe types to train
+  probe_types: [linear, mlp]
+
+  # Linear probe hyperparameters (from Telos Appendix)
+  linear:
+    regularization: 0.01  # L2 weight decay
+    learning_rate: 0.001
+    epochs: 100
+    optimizer: adam
+
+  # MLP probe hyperparameters (from Telos Appendix)
+  mlp:
+    hidden_dim: 1024
+    activation: relu
+    regularization: 0.001  # L2 weight decay
+    learning_rate: 0.0003  # 3e-4
+    epochs: 300
+    optimizer: adam
+
+  # Training settings
+  training:
+    batch_size: 256
+    normalize_inputs: true
+    early_stopping:
+      patience: 10
+      min_delta: 0.0001
+
+  # Data split
+  split:
+    train: 0.8
+    val: 0.1
+    test: 0.1
+
+  # Metrics to compute
+  metrics:
+    - accuracy
+    - per_class_precision
+    - per_class_recall
+    - per_class_f1
+    - confusion_matrix
+    - agent_localization_accuracy
+    - goal_localization_accuracy
+    - mean_distance_error
+
+# Decoder probe (action readout)
+# Input: activation -> Label: {UP, DOWN, LEFT, RIGHT}
+decoder_probe:
+  # Architecture (from Telos Appendix)
+  architecture:
+    hidden1: 128
+    hidden2: 64
+    dropout: 0.1
+
+  # Training hyperparameters
+  training:
+    learning_rate: 0.001
+    batch_size: 32
+    epochs: 100
+    optimizer: adam
+    early_stopping:
+      patience: 10
+      min_delta: 0.0001
+
+  # Evaluation modes
+  evaluation:
+    # Multi-horizon self-consistency
+    multi_horizon:
+      enabled: true
+      max_horizon: 5  # H
+
+    # Cognitive-map optimality
+    cogmap_optimality:
+      enabled: true
+
+# Layer sweep settings
+layer_sweep:
+  # Run probes across all layers
+  enabled: true
+
+  # Or specify specific layers
+  # specific_layers: [0, 6, 12, 18, 24, 30, 36, 39]
+
+# Output settings
+output:
+  dir: outputs/probes
+  save_models: true
+  save_metrics: true
+  save_predictions: false  # Full predictions can be large
