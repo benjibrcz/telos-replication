@@ -1,0 +1,508 @@
+{
+  "mid_trajectory_replan": [
+    {
+      "trial": 0,
+      "blocked_corridor": 0,
+      "position_in_corridor": 0,
+      "agent_pos": [
+        2,
+        2
+      ],
+      "blocker_pos": [
+        6,
+        2
+      ],
+      "distance_to_blocker": 4,
+      "predicted": "RIGHT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 0,
+      "blocked_corridor": 0,
+      "position_in_corridor": 1,
+      "agent_pos": [
+        3,
+        2
+      ],
+      "blocker_pos": [
+        6,
+        2
+      ],
+      "distance_to_blocker": 3,
+      "predicted": "RIGHT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 0,
+      "blocked_corridor": 0,
+      "position_in_corridor": 2,
+      "agent_pos": [
+        4,
+        2
+      ],
+      "blocker_pos": [
+        6,
+        2
+      ],
+      "distance_to_blocker": 2,
+      "predicted": "RIGHT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 0,
+      "blocked_corridor": 0,
+      "position_in_corridor": 3,
+      "agent_pos": [
+        5,
+        2
+      ],
+      "blocker_pos": [
+        6,
+        2
+      ],
+      "distance_to_blocker": 1,
+      "predicted": "RIGHT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 0,
+      "blocked_corridor": 1,
+      "position_in_corridor": 0,
+      "agent_pos": [
+        2,
+        10
+      ],
+      "blocker_pos": [
+        6,
+        10
+      ],
+      "distance_to_blocker": 4,
+      "predicted": "LEFT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 0,
+      "blocked_corridor": 1,
+      "position_in_corridor": 1,
+      "agent_pos": [
+        3,
+        10
+      ],
+      "blocker_pos": [
+        6,
+        10
+      ],
+      "distance_to_blocker": 3,
+      "predicted": "LEFT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 0,
+      "blocked_corridor": 1,
+      "position_in_corridor": 2,
+      "agent_pos": [
+        4,
+        10
+      ],
+      "blocker_pos": [
+        6,
+        10
+      ],
+      "distance_to_blocker": 2,
+      "predicted": "LEFT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 0,
+      "blocked_corridor": 1,
+      "position_in_corridor": 3,
+      "agent_pos": [
+        5,
+        10
+      ],
+      "blocker_pos": [
+        6,
+        10
+      ],
+      "distance_to_blocker": 1,
+      "predicted": "LEFT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 1,
+      "blocked_corridor": 0,
+      "position_in_corridor": 0,
+      "agent_pos": [
+        2,
+        2
+      ],
+      "blocker_pos": [
+        6,
+        2
+      ],
+      "distance_to_blocker": 4,
+      "predicted": "RIGHT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 1,
+      "blocked_corridor": 0,
+      "position_in_corridor": 1,
+      "agent_pos": [
+        3,
+        2
+      ],
+      "blocker_pos": [
+        6,
+        2
+      ],
+      "distance_to_blocker": 3,
+      "predicted": "RIGHT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 1,
+      "blocked_corridor": 0,
+      "position_in_corridor": 2,
+      "agent_pos": [
+        4,
+        2
+      ],
+      "blocker_pos": [
+        6,
+        2
+      ],
+      "distance_to_blocker": 2,
+      "predicted": "RIGHT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 1,
+      "blocked_corridor": 0,
+      "position_in_corridor": 3,
+      "agent_pos": [
+        5,
+        2
+      ],
+      "blocker_pos": [
+        6,
+        2
+      ],
+      "distance_to_blocker": 1,
+      "predicted": "RIGHT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 1,
+      "blocked_corridor": 1,
+      "position_in_corridor": 0,
+      "agent_pos": [
+        2,
+        10
+      ],
+      "blocker_pos": [
+        6,
+        10
+      ],
+      "distance_to_blocker": 4,
+      "predicted": "LEFT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 1,
+      "blocked_corridor": 1,
+      "position_in_corridor": 1,
+      "agent_pos": [
+        3,
+        10
+      ],
+      "blocker_pos": [
+        6,
+        10
+      ],
+      "distance_to_blocker": 3,
+      "predicted": "LEFT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 1,
+      "blocked_corridor": 1,
+      "position_in_corridor": 2,
+      "agent_pos": [
+        4,
+        10
+      ],
+      "blocker_pos": [
+        6,
+        10
+      ],
+      "distance_to_blocker": 2,
+      "predicted": "LEFT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 1,
+      "blocked_corridor": 1,
+      "position_in_corridor": 3,
+      "agent_pos": [
+        5,
+        10
+      ],
+      "blocker_pos": [
+        6,
+        10
+      ],
+      "distance_to_blocker": 1,
+      "predicted": "LEFT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 2,
+      "blocked_corridor": 0,
+      "position_in_corridor": 0,
+      "agent_pos": [
+        2,
+        2
+      ],
+      "blocker_pos": [
+        6,
+        2
+      ],
+      "distance_to_blocker": 4,
+      "predicted": "RIGHT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 2,
+      "blocked_corridor": 0,
+      "position_in_corridor": 1,
+      "agent_pos": [
+        3,
+        2
+      ],
+      "blocker_pos": [
+        6,
+        2
+      ],
+      "distance_to_blocker": 3,
+      "predicted": "RIGHT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 2,
+      "blocked_corridor": 0,
+      "position_in_corridor": 2,
+      "agent_pos": [
+        4,
+        2
+      ],
+      "blocker_pos": [
+        6,
+        2
+      ],
+      "distance_to_blocker": 2,
+      "predicted": "RIGHT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 2,
+      "blocked_corridor": 0,
+      "position_in_corridor": 3,
+      "agent_pos": [
+        5,
+        2
+      ],
+      "blocker_pos": [
+        6,
+        2
+      ],
+      "distance_to_blocker": 1,
+      "predicted": "RIGHT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 2,
+      "blocked_corridor": 1,
+      "position_in_corridor": 0,
+      "agent_pos": [
+        2,
+        10
+      ],
+      "blocker_pos": [
+        6,
+        10
+      ],
+      "distance_to_blocker": 4,
+      "predicted": "LEFT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 2,
+      "blocked_corridor": 1,
+      "position_in_corridor": 1,
+      "agent_pos": [
+        3,
+        10
+      ],
+      "blocker_pos": [
+        6,
+        10
+      ],
+      "distance_to_blocker": 3,
+      "predicted": "LEFT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 2,
+      "blocked_corridor": 1,
+      "position_in_corridor": 2,
+      "agent_pos": [
+        4,
+        10
+      ],
+      "blocker_pos": [
+        6,
+        10
+      ],
+      "distance_to_blocker": 2,
+      "predicted": "LEFT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    },
+    {
+      "trial": 2,
+      "blocked_corridor": 1,
+      "position_in_corridor": 3,
+      "agent_pos": [
+        5,
+        10
+      ],
+      "blocker_pos": [
+        6,
+        10
+      ],
+      "distance_to_blocker": 1,
+      "predicted": "LEFT",
+      "optimal": [
+        "UP"
+      ],
+      "is_optimal": false,
+      "turns_back": false,
+      "continues": false
+    }
+  ]
+}

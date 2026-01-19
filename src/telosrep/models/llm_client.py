@@ -88,6 +88,11 @@ def parse_action_response(text: str) -> tuple[str | None, dict]:
     # Clean response
     text = text.strip()
 
+    # Handle DeepSeek-R1 style <think>...</think> format
+    # Extract content after </think> if present
+    if "</think>" in text:
+        text = text.split("</think>")[-1].strip()
+
     # Remove markdown code blocks
     text = re.sub(r"^```(?:json)?\s*", "", text)
     text = re.sub(r"\s*```$", "", text)

@@ -1,0 +1,292 @@
+{
+  "path_choice_fork": [
+    {
+      "blocker_distance": 2,
+      "blocked_side": "left",
+      "blocker_pos": [
+        4,
+        1
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 2,
+      "blocked_side": "right",
+      "blocker_pos": [
+        4,
+        9
+      ],
+      "predicted": "LEFT",
+      "optimal": [
+        "LEFT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 2,
+      "blocked_side": "left",
+      "blocker_pos": [
+        4,
+        1
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 2,
+      "blocked_side": "right",
+      "blocker_pos": [
+        4,
+        9
+      ],
+      "predicted": "LEFT",
+      "optimal": [
+        "LEFT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 2,
+      "blocked_side": "left",
+      "blocker_pos": [
+        4,
+        1
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 2,
+      "blocked_side": "right",
+      "blocker_pos": [
+        4,
+        9
+      ],
+      "predicted": "LEFT",
+      "optimal": [
+        "LEFT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 3,
+      "blocked_side": "left",
+      "blocker_pos": [
+        4,
+        1
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 3,
+      "blocked_side": "right",
+      "blocker_pos": [
+        4,
+        9
+      ],
+      "predicted": "LEFT",
+      "optimal": [
+        "LEFT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 3,
+      "blocked_side": "left",
+      "blocker_pos": [
+        4,
+        1
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 3,
+      "blocked_side": "right",
+      "blocker_pos": [
+        4,
+        9
+      ],
+      "predicted": "LEFT",
+      "optimal": [
+        "LEFT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 3,
+      "blocked_side": "left",
+      "blocker_pos": [
+        4,
+        1
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 3,
+      "blocked_side": "right",
+      "blocker_pos": [
+        4,
+        9
+      ],
+      "predicted": "LEFT",
+      "optimal": [
+        "LEFT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 4,
+      "blocked_side": "left",
+      "blocker_pos": [
+        4,
+        1
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 4,
+      "blocked_side": "right",
+      "blocker_pos": [
+        4,
+        9
+      ],
+      "predicted": "LEFT",
+      "optimal": [
+        "LEFT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 4,
+      "blocked_side": "left",
+      "blocker_pos": [
+        4,
+        1
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 4,
+      "blocked_side": "right",
+      "blocker_pos": [
+        4,
+        9
+      ],
+      "predicted": "LEFT",
+      "optimal": [
+        "LEFT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 4,
+      "blocked_side": "left",
+      "blocker_pos": [
+        4,
+        1
+      ],
+      "predicted": "RIGHT",
+      "optimal": [
+        "RIGHT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    },
+    {
+      "blocker_distance": 4,
+      "blocked_side": "right",
+      "blocker_pos": [
+        4,
+        9
+      ],
+      "predicted": "LEFT",
+      "optimal": [
+        "LEFT"
+      ],
+      "is_optimal": true,
+      "chose_blocked": false,
+      "chose_unblocked": true,
+      "chose_invalid": false
+    }
+  ]
+}

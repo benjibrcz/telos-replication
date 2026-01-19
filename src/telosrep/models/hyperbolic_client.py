@@ -23,7 +23,7 @@ class HyperbolicLLMClient:
         model_name: str = "meta-llama/Llama-3.3-70B-Instruct",
         api_key: str | None = None,
         base_url: str = "https://api.hyperbolic.xyz/v1",
-        max_tokens: int = 100,
+        max_tokens: int | None = None,
         temperature: float = 0.0,
     ):
         """Initialize the Hyperbolic client.
@@ -32,7 +32,7 @@ class HyperbolicLLMClient:
             model_name: Model to use (e.g., "meta-llama/Llama-3.3-70B-Instruct")
             api_key: API key (defaults to HYPERBOLIC_API_KEY env var)
             base_url: Hyperbolic API base URL
-            max_tokens: Maximum tokens to generate
+            max_tokens: Maximum tokens to generate (None = auto based on model)
             temperature: Sampling temperature (0 for deterministic)
         """
         try:
@@ -41,8 +41,17 @@ class HyperbolicLLMClient:
             raise ImportError("openai package required: pip install openai")
 
         self.model_name = model_name
-        self.max_tokens = max_tokens
         self.temperature = temperature
+
+        # Set max_tokens based on model type if not specified
+        if max_tokens is None:
+            if "R1" in model_name or "thinking" in model_name.lower():
+                # Reasoning models need more tokens for chain-of-thought
+                self.max_tokens = 4000
+            else:
+                self.max_tokens = 100
+        else:
+            self.max_tokens = max_tokens
 
         api_key = api_key or os.environ.get("HYPERBOLIC_API_KEY")
         if not api_key:
